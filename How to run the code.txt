@@ -1,0 +1,4 @@
+To test Daniel's Hackathon what I need to run in VS COde
+
+node ally-agent.mjs <DANIEL'S URL>
+node slds2-agent.mjs <DANIEL'S URL>

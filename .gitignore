@@ -1,0 +1,33 @@
+# Python virtual environment
+UXAgent/.venv/
+UXAgent/__pycache__/
+UXAgent/browser_cache/
+UXAgent/browser_session/
+UXAgent/outputs/
+**/__pycache__/
+*.pyc
+*.pyo
+
+# Node modules
+ux-quality-agents/node_modules/
+UXAgent/experiment-ui/node_modules/
+node_modules/
+
+# Environment variables - NEVER commit API keys
+.env
+.env.local
+*.env
+
+# Generated reports (too large, gitignored)
+ux-quality-agents/reports/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# VS Code
+.vscode/
+
+# Logs
+*.log
+npm-debug.log*
